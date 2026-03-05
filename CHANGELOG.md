@@ -1,3 +1,7 @@
+## Version 3.23.0
+
+- #339 - @hudakh - Ruby 4 compatibility
+
 ## Version 3.22.0
 
 - #332 - @vnegi-digitalocean - add reserved ipv6 support
